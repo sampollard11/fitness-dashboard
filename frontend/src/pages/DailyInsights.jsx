@@ -75,7 +75,7 @@ function ExpandedRow({ row, activities }) {
 
 export default function DailyInsights() {
   const [rows, setRows]                     = useState([])
-  const [range, setRange]                   = useState(30)
+  const [range, setRange]                   = useState(7)
   const [loading, setLoading]               = useState(false)
   const [expandedDate, setExpandedDate]     = useState(null)
   const [expandedActs, setExpandedActs]     = useState(null)
