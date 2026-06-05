@@ -20,7 +20,7 @@ export default function RunningMonthly({ years }) {
         </select>
       </div>
 
-      <table style={s.table}>
+      <div style={s.scrollWrap}><table style={s.table}>
         <thead>
           <tr>
             {['Month', 'Distance (km)', 'Distance (mi)', 'Runs'].map(h => (
@@ -73,17 +73,18 @@ export default function RunningMonthly({ years }) {
             </tr>
           </tfoot>
         )}
-      </table>
+      </table></div>
     </div>
   )
 }
 
 const s = {
   card:       { background: 'var(--surface)', border: '0.5px solid var(--border)', borderRadius: 10, padding: 14, marginBottom: 12 },
-  topBar:     { display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 14 },
-  heading:    { fontSize: 13, fontWeight: 500 },
-  select:     { background: 'var(--bg)', border: '0.5px solid var(--border)', borderRadius: 6, color: 'var(--text)', padding: '5px 10px', fontSize: 12 },
-  table:      { width: '100%', borderCollapse: 'collapse' },
+  topBar:     { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 14, flexWrap: 'wrap' },
+  heading:    { fontSize: 13, fontWeight: 500, minWidth: 0 },
+  select:     { background: 'var(--bg)', border: '0.5px solid var(--border)', borderRadius: 6, color: 'var(--text)', padding: '5px 10px', fontSize: 12, flexShrink: 0 },
+  scrollWrap: { overflowX: 'auto', WebkitOverflowScrolling: 'touch' },
+  table:      { width: '100%', borderCollapse: 'collapse', minWidth: 320 },
   th:         { fontSize: 10, textTransform: 'uppercase', letterSpacing: '0.5px', color: 'var(--muted)', padding: '0 10px 8px', whiteSpace: 'nowrap' },
   td:         { padding: '8px 10px', fontSize: 13, borderTop: '0.5px solid var(--border)', textAlign: 'right' },
   footerRow:  { borderTop: '1px solid var(--border)' },
