@@ -78,7 +78,7 @@ export default function LogToday() {
       <div style={s.card}>
         <h2 style={s.heading}>Log Today</h2>
         <form onSubmit={handleSubmit}>
-          <div style={s.grid}>
+          <div className="r-log-grid" style={s.grid}>
             {field('Date', 'date', 'date')}
             {field('Weight (kg)', 'weight_kg', 'number', '75.0')}
             {field('Body Fat %', 'body_fat_pct', 'number', '18.0')}

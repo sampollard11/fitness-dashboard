@@ -70,10 +70,10 @@ export default function Dashboard() {
   const calories = charts ? mergeCalories(charts.calories_consumed, charts.calories_burned) : []
 
   return (
-    <div style={s.page}>
+    <div className="r-page" style={s.page}>
 
       {/* ── Stat cards ── */}
-      <div style={s.cardRow}>
+      <div className="r-stat-grid" style={s.cardRow}>
         <StatCard label="Weight"       value={summary?.weight_kg    != null ? `${summary.weight_kg} kg`   : '—'} trend={summary?.weight_trend}   />
         <StatCard label="Body Fat"     value={summary?.body_fat_pct != null ? `${summary.body_fat_pct}%`  : '—'} trend={summary?.body_fat_trend} />
         <StatCard label="Avg Calories" value={summary?.avg_calories_7d?.toLocaleString() ?? '—'}                 trend={summary?.cal_trend}      trendUpGood={false} />
@@ -82,7 +82,7 @@ export default function Dashboard() {
       </div>
 
       {/* ── Time range + month filter ── */}
-      <div style={s.rangeRow}>
+      <div className="r-range-row" style={s.rangeRow}>
         {RANGES.map(r => (
           <button key={r.days}
             style={{ ...s.rangeBtn, ...(range === r.days && !monthFilter ? s.rangeActive : {}) }}
@@ -101,7 +101,7 @@ export default function Dashboard() {
       </div>
 
       {/* ── 2-column chart grid ── */}
-      <div style={s.grid}>
+      <div className="r-chart-grid" style={s.grid}>
         <WeightChart      data={charts?.weight   ?? []} />
         <BodyFatChart     data={charts?.body_fat ?? []} />
         <CaloriesChart    data={calories} />

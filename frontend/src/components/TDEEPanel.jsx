@@ -45,7 +45,7 @@ export default function TDEEPanel() {
         </select>
       </div>
 
-      <div style={s.grid}>
+      <div className="r-tdee-grid" style={s.grid}>
         <Stat label="TDEE Estimate"         value={data?.tdee_estimate        != null ? `${data.tdee_estimate.toLocaleString()} kcal`        : null} accent />
         <Stat label="Avg Consumed"          value={data?.avg_calories_consumed != null ? `${data.avg_calories_consumed.toLocaleString()} kcal` : null} />
         <Stat label="Avg Burned (Garmin)"   value={data?.avg_calories_burned   != null ? `${data.avg_calories_burned.toLocaleString()} kcal`   : null} />

@@ -96,7 +96,7 @@ export default function Performance() {
         <h2 style={s.heading}>Performance Records</h2>
         <p style={s.sub}>Auto-calculated from Garmin activity data · Updates on each sync</p>
       </div>
-      <div style={s.grid}>
+      <div className="r-perf-grid" style={s.grid}>
         {records.map(r => <RecordCard key={r.label} {...r} />)}
       </div>
 
