@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python3 -m venv venv)",
+      "Bash(venv/bin/pip install *)",
+      "Bash(../venv/bin/python -c ' *)",
+      "Bash(../venv/bin/python *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/sampollard/.nvm/versions/**)",
+      "Bash(brew list *)",
+      "Bash(venv/bin/pip show *)",
+      "Bash(venv/bin/python *)",
+      "Bash(python3 import_apple_health.py /Users/sampollard/Downloads/apple_health_export/export.xml)",
+      "Bash(scutil --get LocalHostName)",
+      "Bash(ipconfig getifaddr *)",
+      "Bash(/usr/libexec/ApplicationFirewall/socketfilterfw --getglobalstate)",
+      "Bash(curl -s http://192.168.1.146:8000/health)",
+      "Bash(kill 24105 50256)",
+      "Bash(curl -s --max-time 3 http://192.168.1.146:8000/health)",
+      "Bash(grep -rn \"fetch\\('/api\\\\|fetch\\(\\\\`/api\" --include=\"*.jsx\")",
+      "Bash(grep -rn \"fetch\\('/api\\\\|fetch\\(\\\\`/api\" src/ --include=\"*.jsx\")"
+    ]
+  }
+}

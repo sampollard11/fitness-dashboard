@@ -1,0 +1,10 @@
+.env
+data/
+*.db
+__pycache__/
+*.pyc
+.garmin_tokens/
+node_modules/
+frontend/dist/
+frontend/.env
+venv/
